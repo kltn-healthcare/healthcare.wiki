@@ -22,6 +22,7 @@ Sensitive authentication data is stored securely in Manage Jenkins > Credentials
 | Credential Type | Purpose | ID | Details |
 | :--- | :--- | :--- | :--- |
 | Username with Password | Gitea Authentication | jenkins-bot | User: jenkins-bot, Pass: Gitea PAT |
+| Secret Text | Gitea Image Push | gitea-token-admin | Secret: Admin PAT for Registry Login |
 | Secret Text | SonarQube Authentication | sonarqube-token-id | Secret: SonarQube User Token |
 
 ## 1.4. Jenkins Organization Folder Setup
